@@ -1,0 +1,42 @@
+.container {
+    border: 1px solid black;
+    height: 85px;
+    padding: 3px;
+}
+
+.heading {
+    background-color: lightgray;
+    text-align: center;
+    padding: 6px;
+    font-size: 12px;
+}
+
+.heading span {
+    color: red;
+}
+
+.menu {
+    margin-top: 7px;
+}
+
+.menu a {
+    background-color: lightblue;
+    padding: 5px;
+    font-size: 12px;
+    color: purple;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.buttons {
+    margin-top: 5px;
+}
+
+.buttons a {
+    background-color: lightgreen;
+    padding: 5px;
+    font-size: 12px;
+    color: green;
+    display: inline-block;
+    text-decoration: none;
+}
